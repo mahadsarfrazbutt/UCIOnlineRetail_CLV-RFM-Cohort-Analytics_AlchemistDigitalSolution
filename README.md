@@ -1,3 +1,5 @@
+# UCI Online Retail II: Customer Analytics & Business Intelligence
+
 An end-to-end data science project exploring customer value and repeat-purchase behavior in the UCI Online Retail II transaction history. It combines RFM segmentation, cohort retention analysis, BG/NBD and Gamma-Gamma customer lifetime value (CLV) forecasting, and an interactive Streamlit dashboard.
 
 The project addresses a practical retail question: which customers drive historical revenue, how does customer activity change after acquisition, and how can teams explore customer groups and campaign assumptions? The analyses support prioritization and investigation; they do not establish causal effects or guarantee campaign outcomes. A separate revenue leakage audit is not implemented in the inspected notebooks or exports, so leakage findings are not claimed.
@@ -267,7 +269,6 @@ Contributions, suggestions, and improvements are welcome.
 ## Author
 
 - **Name:** Mahad Sarfraz
-- 
 
 ## License
 
