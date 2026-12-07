@@ -1,0 +1,13 @@
+# Exact versions currently installed in the inspected project environment.
+pandas==3.0.3
+numpy==2.5.1
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.1.0
+streamlit==1.67.0
+scikit-learn==1.9.0
+scipy==1.18.0
+lifetimes==0.11.3
+openpyxl==3.1.0
+python-calamine==0.9.1
+jupyter==1.0.0
