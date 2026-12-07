@@ -268,7 +268,7 @@ Contributions, suggestions, and improvements are welcome.
 
 ## Author
 
-- **Name:** Mahad Sarfraz
+**Name:** Mahad Sarfraz
 
 ## License
 
